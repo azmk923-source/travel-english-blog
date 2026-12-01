@@ -223,6 +223,7 @@ I'm sorry, I don't speak English well.
 
 ## 関連記事
 
+- [レストランの英語、海外旅行ではどこまで必要？屋台で英語ゼロになった私が「指差し＋This one」で乗り切った注文のコツ](/blog/restaurant-english/)
 - [ハノイで英語は通じる？弾丸旅行で英語ツアーに参加して、最後に「Get off」でやらかした話](/blog/hanoi-english/)
 - [タイ旅行で英語は通じる？バンコクの食堂で英語が通じず、指差しで乗り切った私の答え](/blog/thailand-english/)
 - [タイ旅行のWiFi・eSIMはどれがいい？Grabが命綱になる国の正直な選び方](/blog/thailand-wifi-esim/)

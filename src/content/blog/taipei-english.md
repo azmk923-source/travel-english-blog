@@ -257,6 +257,7 @@ MRT　：Two tickets to Taipei 101, please.
 
 ## 関連記事
 
+- [レストランの英語、海外旅行ではどこまで必要？屋台で英語ゼロになった私が「指差し＋This one」で乗り切った注文のコツ](/blog/restaurant-english/)
 - [ハノイで英語は通じる？弾丸旅行で英語ツアーに参加して、最後に「Get off」でやらかした話](/blog/hanoi-english/)
 - [台湾で英語は通じる？高雄では逆に中国語で道を聞かれた私が、地域別に答えます](/blog/taiwan-english/)
 - [台湾旅行のWiFi・eSIMはどれがいい？台湾リピーターが正直に比較](/blog/taiwan-wifi-esim/)
