@@ -233,6 +233,7 @@ I'm sorry, I don't speak English well.
 
 ## 関連記事
 
+- [入国審査の英語｜聞かれるのは「目的・日数・泊まる場所」の3つ。答えは一語で足ります](/blog/immigration-english/)
 - [英語が話せないまま海外旅行に行っていい？結論、行けます。ただし困る場面は3つだけあります](/blog/cant-speak-english-travel/)
 - [アジア旅行で使える英語フレーズ集【シーン別50選】](/blog/travel-english-phrases/)
 - [海外航空券を安く取る7つのコツ【アジア旅行リピーターの正直な予約手順】](/blog/overseas-flight-tips/)

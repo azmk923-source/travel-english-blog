@@ -36,6 +36,8 @@ heroImage: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&
 （ホテル名を告げる）：I'm staying at ○○ hotel.
 ```
 
+聞かれる質問と答え方の詳細は→ [入国審査の英語｜聞かれるのは「目的・日数・泊まる場所」の3つ。答えは一語で足ります](/blog/immigration-english/)
+
 ### 機内
 
 ```
@@ -244,6 +246,7 @@ NativeCampは回数無制限で受けられるオンライン英会話で、上�
 
 ## 関連記事
 
+- [入国審査の英語｜聞かれるのは「目的・日数・泊まる場所」の3つ。答えは一語で足ります](/blog/immigration-english/)
 - [レストランの英語、海外旅行ではどこまで必要？屋台で英語ゼロになった私が「指差し＋This one」で乗り切った注文のコツ](/blog/restaurant-english/)
 - [英語が話せないまま海外旅行に行っていい？結論、行けます。ただし困る場面は3つだけあります](/blog/cant-speak-english-travel/)
 - [旅行のためのオンライン英会話おすすめ比較【初心者向けに正直に選んだ】](/blog/online-english-comparison/)
